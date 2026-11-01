@@ -200,6 +200,7 @@ mark{background:rgba(61,220,151,.14);color:var(--accent);padding:0 4px;border-ra
 }
 .edu h3{margin:0;font-size:1.02rem}
 .edu p{margin:4px 0 0;color:var(--fg-dim);font-size:.9rem}
+.edu.cert{margin-bottom:10px}
 .edu .when{font-family:var(--mono);font-size:.78rem;color:var(--fg-mute)}
 
 .contact{text-align:center;padding:64px 0 30px}
@@ -248,7 +249,9 @@ footer{
       <a href="#skills">skills</a>
       <a href="#experience">experience</a>
       <a href="#projects">projects</a>
+      <a href="#personal">personal</a>
       <a href="#education">education</a>
+      <a href="#certifications">certs</a>
       <a href="#contact">contact</a>
       <a href="https://github.com/exi-t" target="_blank" rel="noopener">github ↗</a>
     </div>
@@ -329,6 +332,16 @@ footer{
       </div>
 
       <div class="card">
+        <h3>AWS (Cloud)</h3>
+        <div class="tags">
+          <span class="tag">EC2</span><span class="tag">VPC</span>
+          <span class="tag">S3</span><span class="tag">IAM roles</span>
+          <span class="tag">Elastic IP</span><span class="tag">Security groups</span>
+          <span class="tag">AWS CLI</span><span class="tag">Terraform (AWS)</span>
+        </div>
+      </div>
+
+      <div class="card">
         <h3>Infrastructure &amp; Virtualisation</h3>
         <div class="tags">
           <span class="tag">Bare metal</span><span class="tag">Proxmox VE</span>
@@ -391,7 +404,7 @@ footer{
     <div class="job">
       <div class="job-head">
         <h3>DevOps / DevSecOps Engineer</h3>
-        <span class="job-when">July 2023 — Present</span>
+        <span class="job-when">July 2024 — Nov 2026</span>
       </div>
       <p class="job-co">Hardcode · Astana, Kazakhstan</p>
       <ul>
@@ -464,6 +477,38 @@ footer{
   </div>
 </section>
 
+<section id="personal" class="rv">
+  <div class="wrap">
+    <h2>Personal Projects</h2>
+    <p class="sub">// built and run on my own</p>
+    <div class="projects">
+
+      <div class="proj">
+        <div class="ic">💼</div>
+        <h3>Jobs Mini App for Telegram (@vacs_jobs_bot)</h3>
+        <p>A job board that lives inside Telegram, built by me end to end. Job groups in Kazakhstan are noisy, full of spam and need moderators; this app replaces them. Vacancies live only in the app, a form and automatic checks replace the moderator, and seekers apply, chat, take screening tests and book interviews without leaving Telegram. UI in English, Russian and Kazakh.</p>
+        <p>Go backend (API, bot webhook, background jobs, Telegram initData signature check), Svelte UI, PostgreSQL 16. Runs in Docker Compose on AWS EC2 behind Caddy with automatic Let's Encrypt HTTPS, with daily database and media backups to S3.</p>
+        <div class="meta">Go · Svelte · PostgreSQL · Docker · Caddy · AWS EC2 · S3</div>
+      </div>
+
+      <div class="proj">
+        <div class="ic">☁️</div>
+        <h3>AWS Kubernetes Lab (kubeadm on EC2)</h3>
+        <p>Self-built Kubernetes v1.36 cluster on EC2 — 1 control plane and 3 workers — fully in Terraform: own VPC with public and private subnets, the control-plane node as NAT for private workers, locked-down security groups, first-boot scripts via cloud-init. Calico CNI with NetworkPolicy, Helm, metrics-server, Gateway API. Used for CKA practice: etcd backup and restore, kubeadm upgrades, RBAC, node drain and rejoin.</p>
+        <div class="meta">AWS EC2 · VPC · Terraform · kubeadm · Calico · CKA</div>
+      </div>
+
+      <div class="proj">
+        <div class="ic">🗄️</div>
+        <h3>AWS Infrastructure as Code &amp; Backups</h3>
+        <p>Imported hand-made AWS resources (EC2, Elastic IP, security group, S3 bucket) into Terraform. S3 backup bucket with versioning, blocked public access and lifecycle expiry; the VM uploads backups with an IAM instance role — no access keys stored on the server. Cost control by tagging and scripted stop/start.</p>
+        <div class="meta">Terraform import · S3 · IAM · AWS CLI · cost control</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <section id="education" class="rv">
   <div class="wrap">
     <h2>Education</h2>
@@ -474,6 +519,48 @@ footer{
         <p>Bachelor's in Cybersecurity · GPA 3.5 / 4.0 · Astana, Kazakhstan</p>
       </div>
       <span class="when">Sep 2021 — Jun 2024</span>
+    </div>
+  </div>
+</section>
+
+<section id="certifications" class="rv">
+  <div class="wrap">
+    <h2>Certifications</h2>
+    <p class="sub">// verified credentials</p>
+    <div class="edu cert">
+      <div>
+        <h3><a href="certs/Cisco_Network_Security.pdf" target="_blank" rel="noopener">Network Security</a></h3>
+        <p>Cisco Networking Academy · Cert ID: d4ee4d25-5278-40f9-9fb0-37a8203cf52e</p>
+      </div>
+      <span class="when">Nov 2023</span>
+    </div>
+    <div class="edu cert">
+      <div>
+        <h3><a href="certs/Cisco_IT_Essentials_2023.pdf" target="_blank" rel="noopener">IT Essentials: PC Hardware and Software</a></h3>
+        <p>Cisco Networking Academy · Cert ID: 954c381b-1514-4072-b8fc-422afc569469</p>
+      </div>
+      <span class="when">Feb 2023</span>
+    </div>
+    <div class="edu cert">
+      <div>
+        <h3><a href="certs/Cisco_Cybersecurity_Essentials.pdf" target="_blank" rel="noopener">Cybersecurity Essentials</a></h3>
+        <p>Cisco Networking Academy · Cert ID: e1e1b6e0-2130-4e93-bc18-63cd6289a5cd</p>
+      </div>
+      <span class="when">Sep 2022</span>
+    </div>
+    <div class="edu cert">
+      <div>
+        <h3><a href="certs/Cisco_Introduction_to_Cybersecurity.pdf" target="_blank" rel="noopener">Introduction to Cybersecurity</a></h3>
+        <p>Cisco Networking Academy · Cert ID: cc6436c0-bd73-4bce-8a44-e8cfa5b3e274</p>
+      </div>
+      <span class="when">Sep 2022</span>
+    </div>
+    <div class="edu cert">
+      <div>
+        <h3><a href="certs/Cisco_IT_Essentials_2021.pdf" target="_blank" rel="noopener">IT Essentials: PC Hardware and Software</a></h3>
+        <p>Cisco Networking Academy · Cert ID: 0d408e9f-39a0-49c5-adfc-266a95579dff</p>
+      </div>
+      <span class="when">Jan 2021</span>
     </div>
   </div>
 </section>

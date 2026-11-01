@@ -1,0 +1,273 @@
+%-------------------------
+% Resume in LaTeX
+% Maralbayev Adil - DevOps / DevSecOps Engineer
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeBullet}[1]{\item\small{#1 \vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\Large Maralbayev Adil} & Email: \href{mailto:madil6583@gmail.com}{madil6583@gmail.com} \\
+  \textit{\small DevOps / DevSecOps Engineer} & Mobile: +7 702 700 2809 \\
+  \href{https://www.linkedin.com/in/adil-maralbayev-769853280/}{linkedin.com/in/adil-maralbayev} \,|\,
+  \href{https://exi-t.github.io}{exi-t.github.io} & Astana, Kazakhstan \\
+\end{tabular*}
+
+%-----------SUMMARY-----------------
+\section{Summary}
+\small{DevOps / DevSecOps Engineer with 2+ years of hands-on experience building and operating on-premise
+production infrastructure --- 200+ virtual machines across 15+ hypervisors and 15+ Kubernetes clusters ---
+serving 30+ B2B and B2G systems at 99.9\%+ uptime, including government services used Kazakhstan-wide.
+Specialised in bare-metal and hypervisor-based Kubernetes, Docker Swarm, GitLab CI/CD with embedded security
+gates, and Infrastructure as Code with Ansible and Terraform. Prepared and passed state information security
+certification for third-class (K3) government information systems. Strong background in Linux and PostgreSQL
+hardening, network segmentation and DMZ design, high availability, disaster recovery, and observability.
+Hands-on AWS experience (EC2, VPC, S3, IAM) through a production personal project and a Terraform-built
+Kubernetes lab. Backend development background in Go, applied daily to automation and to faster root-cause
+analysis with product teams.}
+\vspace{2pt}
+
+%-----------TECHNICAL SKILLS-----------------
+\section{Technical Skills}
+\resumeSubHeadingListStart
+  \resumeItem{Containers \& Orchestration}
+    {Kubernetes (kubeadm, HA control plane, cluster scaling), Helm, kubectl, Docker, Docker Swarm, containerd}
+  \resumeItem{CI/CD \& DevSecOps}
+    {GitLab CI/CD, pipeline caching and build optimisation, secret scanning (gitleaks / trufflehog), SAST,
+     container image scanning (Trivy), GitLab secret \& environment separation, artifact registries}
+  \resumeItem{IaC \& Automation}
+    {Ansible, Terraform, Helm charts and manifests, Bash, Go, Python, n8n workflow automation,
+     Claude Code / LLM-assisted automation}
+  \resumeItem{Cloud (AWS)}
+    {EC2, VPC (public / private subnets, routing, NAT), Security Groups, Elastic IP, S3 (versioning, lifecycle,
+     public access block), IAM roles and instance profiles, AWS CLI, Terraform AWS provider and resource import}
+  \resumeItem{Infrastructure \& Virtualisation}
+    {On-premise bare metal, Proxmox VE, XCP-ng / Xen Orchestra, VMware Cloud Director, Linux (Ubuntu, RHEL-based)}
+  \resumeItem{Networking \& Security}
+    {DMZ segmentation, VLANs, firewalling (iptables / nftables / ufw), HAProxy, Nginx, VPN tunnels,
+     SSH \& PAM hardening, auditd, CIS-style OS baselines, least-privilege access control, TLS / PKI}
+  \resumeItem{Databases}
+    {PostgreSQL (Patroni HA, replication, tuning, pgBackRest / WAL archiving, TimescaleDB, role \& network hardening)}
+  \resumeItem{Observability}
+    {Prometheus, Grafana, Alertmanager, Node / Blackbox / cAdvisor / SQL exporters, Elasticsearch, Logstash, Kibana}
+  \resumeItem{Backup \& DR}
+    {Veeam Agent for Linux, Vinchin, Proxmox Backup Server, logical \& physical PostgreSQL backups, restore drills}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Hardcode}{Astana, Kazakhstan}
+      {DevOps / DevSecOps Engineer}{July 2024 -- November 2026}
+      \resumeItemListStart
+
+        \resumeBullet{Designed and delivered on-premise production infrastructure from bare metal upward ---
+          hypervisors, virtual machines, network segmentation, storage, backup and monitoring --- growing the
+          estate to \textbf{200+ virtual machines across 15+ hypervisors} and supporting \textbf{30+ production
+          customer systems} at \textbf{99.9\%+ uptime}, including state services operated Kazakhstan-wide.}
+
+        \resumeBullet{Reduced GitLab CI/CD pipeline build time by \textbf{approximately 50\%} by introducing
+          layered Docker build caching, dependency caches and shared runner strategy, cutting delivery
+          feedback loops for development teams.}
+
+        \resumeBullet{Embedded security gates directly into CI/CD as mandatory pipeline stages --- automated
+          secret detection (passwords, API keys, private keys, tokens), container image vulnerability
+          scanning and configuration linting --- preventing credentials and vulnerable images from ever
+          reaching build artifacts or production registries.}
+
+        \resumeBullet{Prepared and successfully certified \textbf{two government projects} against Kazakhstan
+          information security requirements as \textbf{third-class (K3) information systems} --- the
+          classification applied to state information systems under the Unified Technical Requirements,
+          verified by attestation testing of the State Technical Service (GTS)
+          before a system may be put into commercial operation. Owned the full cycle: gap analysis against
+          the requirements, OS and application hardening, evidence and documentation package, coordination
+          with SOC and auditors during assessment, and remediation of all identified findings.}
+
+        \resumeBullet{Deployed, configured and operated \textbf{15+ highly available Kubernetes clusters on
+          on-premise infrastructure end to end and independently} --- each spanning \textbf{15--25 nodes}
+          across 2--3 physical servers, with multi-master control plane, external etcd, load balancing on a
+          keepalived VIP, CNI, ingress, persistent storage and HA application topologies --- with no managed
+          cloud control plane to fall back on.}
+
+        \resumeBullet{Scaled production Kubernetes clusters horizontally on multiple occasions, adding and
+          safely draining / removing worker nodes with \textbf{zero downtime} to match workload growth and to
+          decommission hardware, including certificate rotation and control-plane maintenance.}
+
+        \resumeBullet{Hardened Linux estate to security-baseline standard: SSH hardening (key-only auth,
+          restricted ciphers and access), PAM policies (password complexity, lockout, session limits),
+          auditd rule sets, kernel and sysctl tuning, firewall policy, and least-privilege access control
+          for virtual machines, databases and services --- rolled out consistently across all stands via Ansible.}
+
+        \resumeBullet{Designed network segmentation and \textbf{DMZ zoning} separating public-facing entry
+          points from application and database tiers, with controlled ingress/egress, reverse proxies and
+          VPN-only administrative access, meeting regulator requirements for state systems.}
+
+        \resumeBullet{Administered PostgreSQL in production: HA clustering and replication, security
+          configuration (network ACLs, \texttt{pg\_hba} policy, role separation, TLS, encrypted credentials)
+          and performance tuning (memory, checkpoint, autovacuum and query optimisation) --- reducing slow
+          query load and stabilising high-traffic production databases.}
+
+        \resumeBullet{Built enterprise backup and disaster recovery: Veeam, Vinchin and Proxmox Backup Server
+          for VM backup, replication and restore, plus PostgreSQL logical and physical backups with WAL
+          archiving and point-in-time recovery. Automated scheduling, monitored backup health and ran regular
+          restore drills with a \textbf{100\% successful restore record} --- proving recoverability rather
+          than assuming it.}
+
+        \resumeBullet{Implemented full-stack monitoring and observability across all projects --- Prometheus,
+          Grafana, Alertmanager with Node, Blackbox, cAdvisor and SQL exporters, centralised ELK logging, and
+          automated alert routing to email and messengers via n8n --- turning silent failures into actionable
+          alerts and cutting incident response time by \textbf{40--50\%}.}
+
+        \resumeBullet{Standardised infrastructure with Infrastructure as Code: Ansible roles and playbooks and
+          Terraform provisioning for virtual machines, applications, backups and monitoring --- reducing manual
+          operational work by \textbf{approximately 70\%}, eliminating configuration drift and making new
+          environments reproducible instead of hand-built.}
+
+        \resumeBullet{Automated recurring operational work with \textbf{Go, Bash and Python} tooling ---
+          health checks, backup verification, log rotation, certificate expiry monitoring and bulk fleet
+          operations --- removing repetitive manual toil from the team's day.}
+
+        \resumeBullet{Adopted \textbf{Claude Code and LLM-assisted engineering} as a working part of the
+          delivery process for automation scripting, IaC authoring, log and incident analysis, and
+          documentation, and introduced AI-assisted diagnostic workflows to colleagues --- measurably
+          improving team productivity and response time.}
+
+        \resumeBullet{Provided continuous production support and on-call incident response for 30+ customer
+          systems, sustaining \textbf{99.9\%+ uptime}: debugging, root cause analysis, system recovery and
+          post-incident follow-up across the full stack, from hypervisor and network through Kubernetes to
+          application and database layers.}
+
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Freelance}{Astana, Kazakhstan}
+      {Backend Developer (Go)}{2022 -- July 2023}
+      \resumeItemListStart
+        \resumeBullet{Developed backend services in Go, gaining a working understanding of web application
+          architecture, request lifecycle and common failure modes --- applied since as a DevOps engineer to
+          diagnose application-level incidents quickly and collaborate effectively with backend and frontend teams.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------KEY PROJECTS-----------------
+\section{Key Projects}
+\resumeSubHeadingListStart
+  \resumeItem{Government Information Security Certification (K3)}
+    {Led infrastructure preparation for two state systems through Kazakhstan's information security
+     attestation as third-class information systems --- hardening, access control, documentation and
+     regulator coordination --- both passed.}
+  \resumeItem{On-Premise HA Kubernetes Platform}
+    {Built and operated 15+ multi-master Kubernetes clusters (15--25 nodes each) on company hardware,
+     including HA control plane, load balancing, ingress, persistent storage, GitLab CI/CD delivery and
+     Helm-based release management.}
+  \resumeItem{Secure CI/CD Pipeline Programme}
+    {Rebuilt GitLab pipelines for Docker Swarm and Kubernetes with build caching (\textasciitilde50\% faster builds),
+     mandatory secret-scanning and image-scanning stages, Ansible-driven deployment and strict environment separation.}
+\resumeSubHeadingListEnd
+
+%-----------PERSONAL PROJECTS-----------------
+\section{Personal Projects}
+\resumeSubHeadingListStart
+  \resumeItem{Jobs Mini App for Telegram (@vacs\_jobs\_bot), 2026}
+    {Designed, built and run alone: a job board inside Telegram that replaces noisy, spam-filled vacancy groups
+     in Kazakhstan. Vacancies live only in the app; a form and automatic checks replace the moderator; seekers
+     apply, chat, pass screening tests and book interviews without leaving Telegram (en / ru / kk).
+     Go backend (REST API, bot webhook, background jobs, Telegram initData signature check), Svelte UI,
+     PostgreSQL 16; Docker Compose on AWS EC2 behind Caddy with automatic Let's Encrypt HTTPS;
+     daily database and media backups to S3 through an IAM instance role, with no stored access keys.}
+  \resumeItem{AWS Kubernetes Lab (kubeadm on EC2), 2026}
+    {Built a Kubernetes v1.36 cluster (1 control plane + 3 workers) on EC2 fully with Terraform: own VPC with
+     public and private subnets, control-plane node as NAT for the private workers, restricted security groups,
+     cloud-init first-boot scripts. Calico CNI with NetworkPolicy, Helm, metrics-server, Gateway API.
+     Used for CKA practice: etcd backup and restore, kubeadm upgrades, RBAC, node drain and rejoin.}
+  \resumeItem{AWS Infrastructure as Code \& Backups, 2026}
+    {Imported console-made AWS resources (EC2, Elastic IP, security group, S3) into Terraform. S3 backup bucket
+     with versioning, blocked public access and lifecycle expiry; cost control through tagging and scripted stop / start.}
+\resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------------
+\section{Certifications}
+\resumeSubHeadingListStart
+  \resumeItem{Cisco Networking Academy}
+    {Network Security (Nov 2023); IT Essentials: PC Hardware and Software (Feb 2023);
+     Cybersecurity Essentials (Sep 2022); Introduction to Cybersecurity (Sep 2022)}
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Astana IT University (AITU)}{Astana, Kazakhstan}
+      {Bachelor's in Cybersecurity; GPA: 3.5 / 4.0}{Sep. 2021 -- June 2024}
+  \resumeSubHeadingListEnd
+
+\end{document}
