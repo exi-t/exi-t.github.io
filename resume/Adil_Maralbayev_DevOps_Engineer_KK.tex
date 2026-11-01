@@ -77,55 +77,50 @@
 %----------HEADING-----------------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
   \textbf{\Large Маралбаев Адиль} & Email: \href{mailto:madil6583@gmail.com}{madil6583@gmail.com} \\
-  \textit{\small DevOps / DevSecOps инженер} & Телефон: +7 702 700 2809 \\
+  \textit{\small Middle DevOps / DevSecOps инженер} & Телефон: +7 702 700 2809 \\
   \href{https://www.linkedin.com/in/adil-maralbayev-769853280/}{linkedin.com/in/adil-maralbayev} \,|\,
   \href{https://exi-t.github.io}{exi-t.github.io} & Астана, Қазақстан \\
 \end{tabular*}
 
 %-----------SUMMARY-----------------
 \section{Өзім туралы}
-\small{On-premise production инфрақұрылымын құру мен пайдалану бойынша 2+ жыл практикалық тәжірибесі бар
-DevOps / DevSecOps инженер: 15+ гипервизордағы 200+ виртуалды машина және 15+ Kubernetes кластері ---
-99.9\%+ uptime деңгейінде жұмыс істейтін 30+ B2B және B2G жүйесі, оның ішінде бүкіл Қазақстан бойынша
-қолданылатын мемлекеттік қызметтер. Мамандануы: bare-metal және гипервизор негізіндегі Kubernetes, Docker Swarm,
-ішіне қауіпсіздік тексерулері енгізілген GitLab CI/CD, Ansible және Terraform арқылы Infrastructure as Code.
-Үшінші класты (K3) мемлекеттік ақпараттық жүйелерді ақпараттық қауіпсіздік бойынша мемлекеттік аттестацияға
-дайындап, одан сәтті өткізді. Linux және PostgreSQL hardening, желіні сегменттеу және DMZ жобалау, жоғары
-қолжетімділік, апатты қалпына келтіру және observability бойынша берік білімі бар. Production жеке жобасы және
+\small{On-premise production инфрақұрылымын құру мен пайдалануда 2+ жыл тәжірибесі бар Middle DevOps / DevSecOps
+инженер: 15+ гипервизордағы 200+ VM және 15+ Kubernetes кластері, 99.9\%+ uptime деңгейінде жұмыс істейтін 30+ B2B
+және B2G жүйесі, оның ішінде бүкіл Қазақстан бойынша қолданылатын мемлекеттік қызметтер. Негізгі бағыт: bare-metal
+Kubernetes, Docker Swarm, қауіпсіздік тексерулері бар GitLab CI/CD, Ansible және Terraform арқылы IaC. Мемлекеттік
+жүйелер үшін ақпараттық қауіпсіздік бойынша мемлекеттік аттестациядан (K3) өтті. Linux және PostgreSQL hardening,
+DMZ жобалау, HA, апатты қалпына келтіру және observability бойынша берік білімі бар. Production жеке жобасы және
 Terraform арқылы құрылған Kubernetes зертханасы арқылы AWS-пен (EC2, VPC, S3, IAM) практикалық тәжірибесі бар.
-Go тілінде backend әзірлеу тәжірибесі бар, оны күнделікті автоматтандыруда және өнім командаларымен бірге
-ақаулардың түпкі себебін жылдам анықтауда қолданады.}
-\vspace{2pt}
+Go backend тәжірибесін күнделікті автоматтандыруда және ақаулардың түпкі себебін анықтауда қолданады.}
 
 %-----------TECHNICAL SKILLS-----------------
 \section{Техникалық дағдылар}
 \resumeSubHeadingListStart
   \resumeItem{Контейнерлер және оркестрация}
-    {Kubernetes (kubeadm, HA control plane, кластерді масштабтау), Helm, kubectl, Docker, Docker Swarm, containerd}
+    {Kubernetes (kubeadm, HA control plane, масштабтау), Helm, Docker, Docker Swarm, containerd}
   \resumeItem{CI/CD және DevSecOps}
-    {GitLab CI/CD, pipeline кэштеу және build оңтайландыру, құпияларды сканерлеу (gitleaks / trufflehog), SAST,
-     контейнер образдарын сканерлеу (Trivy), GitLab құпиялары мен орталарын бөлу, artifact registry}
+    {GitLab CI/CD, build кэштеу, SonarQube, SAST, құпияларды сканерлеу (gitleaks / trufflehog), образдарды сканерлеу (Trivy),
+     орталар мен құпияларды бөлу, artifact registry}
   \resumeItem{IaC және автоматтандыру}
-    {Ansible, Terraform, Helm charts және манифестер, Bash, Go, Python, n8n арқылы workflow автоматтандыру,
-     Claude Code / LLM көмегімен автоматтандыру}
+    {Ansible, Terraform, Helm charts, Bash, Go, Python, n8n, Claude Code / LLM көмегімен автоматтандыру}
   \resumeItem{Бұлт (AWS)}
-    {EC2, VPC (public / private subnets, маршруттау, NAT), Security Groups, Elastic IP, S3 (versioning, lifecycle,
-     public access block), IAM рөлдері және instance profiles, AWS CLI, Terraform AWS provider және ресурстарды импорттау;
-     жоғары жүктеме кезінде кластерді автоматты кеңейту үшін Karpenter мен HPA бойынша базалық білім}
-  \resumeItem{Инфрақұрылым және виртуализация}
-    {On-premise bare metal, Proxmox VE, XCP-ng / Xen Orchestra, VMware Cloud Director, Linux (Ubuntu, RHEL негізіндегі);
+    {EC2, VPC (public / private subnets, NAT), Security Groups, Elastic IP, S3 (versioning, lifecycle, public access block),
+     IAM рөлдері / instance profiles, AWS CLI, Terraform AWS және ресурстарды импорттау; жүктеме кезінде кластерді
+     автомасштабтау үшін Karpenter + HPA бойынша базалық білім}
+  \resumeItem{Инфрақұрылым}
+    {Bare metal, Proxmox VE, XCP-ng / Xen Orchestra, VMware Cloud Director, Linux (Ubuntu, RHEL);
      GPU серверін баптауда аздаған тәжірибе (NVIDIA драйверлері, CUDA)}
   \resumeItem{Желі және қауіпсіздік}
-    {DMZ сегменттеу, VLAN, firewall (iptables / nftables / ufw), HAProxy, Nginx, VPN туннельдер,
-     SSH және PAM hardening, auditd, CIS үлгісіндегі ОЖ baseline, ең аз артықшылық қағидасымен қолжетімділікті басқару, TLS / PKI}
+    {DMZ, VLAN, iptables / nftables / ufw, HAProxy, Nginx, VPN, SSH және PAM hardening, auditd, CIS үлгісіндегі baseline,
+     ең аз артықшылық қағидасы, TLS / PKI}
   \resumeItem{Дерекқорлар}
-    {PostgreSQL (Patroni HA, репликация, баптау, pgBackRest / WAL архивтеу, TimescaleDB, рөлдер мен желі бойынша hardening)}
+    {PostgreSQL (Patroni HA, репликация, баптау, pgBackRest / WAL архивтеу, TimescaleDB, hardening)}
   \resumeItem{Observability}
-    {Prometheus, Grafana, Alertmanager, Node / Blackbox / cAdvisor / SQL exporters, Elasticsearch, Logstash, Kibana}
+    {Prometheus, Grafana, Alertmanager, Node / Blackbox / cAdvisor / SQL exporters, ELK (Elasticsearch, Logstash, Kibana)}
   \resumeItem{Backup және DR}
     {Veeam Agent for Linux, Vinchin, Proxmox Backup Server, PostgreSQL логикалық және физикалық бэкаптары, қалпына келтіру жаттығулары}
   \resumeItem{Архитектура}
-    {Инфрақұрылым және сервис архитектурасының модельдері үшін ArchiMate-пен аздаған тәжірибе}
+    {ArchiMate-пен аздаған тәжірибе (инфрақұрылым және сервис модельдері)}
 \resumeSubHeadingListEnd
 
 %-----------EXPERIENCE-----------------
@@ -134,146 +129,73 @@ Go тілінде backend әзірлеу тәжірибесі бар, оны к�
 
     \resumeSubheading
       {Hardcode}{Астана, Қазақстан}
-      {DevOps / DevSecOps инженер}{шілде 2024 -- қараша 2026}
+      {Middle DevOps / DevSecOps инженер}{шілде 2024 -- қараша 2026}
       \resumeItemListStart
-
-        \resumeBullet{On-premise production инфрақұрылымын bare metal деңгейінен бастап жобалап, іске қостым ---
-          гипервизорлар, виртуалды машиналар, желіні сегменттеу, сақтау жүйелері, бэкап және мониторинг ---
-          инфрақұрылымды \textbf{15+ гипервизордағы 200+ виртуалды машинаға} дейін кеңейтіп, \textbf{30+ production
-          клиенттік жүйесін} \textbf{99.9\%+ uptime} деңгейінде қолдадым, оның ішінде бүкіл Қазақстан бойынша жұмыс
-          істейтін мемлекеттік қызметтер.}
-
-        \resumeBullet{Көп қабатты Docker build кэштеуін, тәуелділік кэштерін және ортақ runner стратегиясын енгізу
-          арқылы GitLab CI/CD pipeline build уақытын \textbf{шамамен 50\%-ға} қысқарттым, бұл әзірлеу командалары
-          үшін жеткізу кері байланысын жылдамдатты.}
-
-        \resumeBullet{Қауіпсіздік тексерулерін CI/CD-ге міндетті pipeline кезеңдері ретінде тікелей енгіздім ---
-          құпияларды автоматты анықтау (парольдер, API кілттері, жеке кілттер, токендер), контейнер образдарының
-          осалдықтарын сканерлеу және конфигурация linting --- бұл тіркелгі деректері мен осал образдардың build
-          артефактілеріне немесе production registry-ге түсуіне мүлде жол бермейді.}
-
-        \resumeBullet{\textbf{Екі мемлекеттік жобаны} Қазақстанның ақпараттық қауіпсіздік талаптары бойынша
-          \textbf{үшінші класты (K3) ақпараттық жүйе} ретінде дайындап, аттестациядан сәтті өткіздім --- бұл
-          Бірыңғай техникалық талаптарға сәйкес мемлекеттік ақпараттық жүйелерге қолданылатын класс, оны жүйе
-          өнеркәсіптік пайдалануға берілгенге дейін Мемлекеттік техникалық қызметтің (МТҚ) аттестаттау сынағы
-          растайды. Толық циклге жауап бердім: талаптар бойынша gap analysis, ОЖ мен қосымшалар hardening,
-          дәлелдемелер мен құжаттама пакеті, бағалау кезінде SOC пен аудиторлармен үйлестіру және анықталған
-          барлық ескертулерді жою.}
-
-        \resumeBullet{\textbf{On-premise инфрақұрылымда 15+ жоғары қолжетімді Kubernetes кластерін басынан аяғына
-          дейін өз бетімше} орнатып, баптап, пайдаландым --- әрқайсысы 2--3 физикалық серверде \textbf{15--25 түйіннен}
-          тұрады, multi-master control plane, сыртқы etcd, keepalived VIP негізіндегі жүктемені теңестіру, CNI,
-          ingress, тұрақты сақтау жүйесі және HA қосымша топологиялары бар --- сүйенетін managed бұлттық control
-          plane жоқ.}
-
-        \resumeBullet{Production Kubernetes кластерлерін бірнеше рет горизонталь масштабтадым: жүктеменің өсуіне
-          сәйкес және жабдықты пайдаланудан шығару үшін worker түйіндерін \textbf{zero downtime} режимінде қосып,
-          қауіпсіз drain / алып тастадым, оның ішінде сертификаттарды ауыстыру және control plane қызмет көрсету.}
-
-        \resumeBullet{Linux инфрақұрылымын security baseline стандартына дейін hardening жасадым: SSH hardening (тек
-          кілт арқылы аутентификация, шектелген шифрлар мен қолжетімділік), PAM саясаттары (пароль күрделілігі,
-          бұғаттау, сессия шектеулері), auditd ережелері, ядро мен sysctl баптау, firewall саясаты және виртуалды
-          машиналар, дерекқорлар мен сервистер үшін ең аз артықшылық қағидасымен қолжетімділікті басқару ---
-          барлық стендтерге Ansible арқылы біркелкі енгізілді.}
-
-        \resumeBullet{Сыртқа ашық кіру нүктелерін қосымша және дерекқор деңгейлерінен бөлетін желі сегменттеуі мен
-          \textbf{DMZ аймақтарын} жобаладым: бақыланатын ingress/egress, reverse proxy және тек VPN арқылы
-          әкімшілік қолжетімділік --- мемлекеттік жүйелерге қойылатын реттеуші талаптарына сәйкес.}
-
-        \resumeBullet{Production ортада PostgreSQL әкімшілігін жүргіздім: HA кластерлеу және репликация, қауіпсіздік
-          конфигурациясы (желілік ACL, \texttt{pg\_hba} саясаты, рөлдерді бөлу, TLS, шифрланған тіркелгі деректері)
-          және өнімділікті баптау (жады, checkpoint, autovacuum және сұрауларды оңтайландыру) --- баяу сұраулар
-          жүктемесін азайтып, жоғары трафикті production дерекқорларын тұрақтандырдым.}
-
-        \resumeBullet{Корпоративтік бэкап және апатты қалпына келтіру жүйесін құрдым: VM бэкабы, репликациясы және
-          қалпына келтіру үшін Veeam, Vinchin және Proxmox Backup Server, сонымен қатар WAL архивтеу және
-          point-in-time recovery бар PostgreSQL логикалық және физикалық бэкаптары. Кестені автоматтандырдым,
-          бэкап күйін бақыладым және тұрақты түрде қалпына келтіру жаттығуларын өткіздім, \textbf{қалпына
-          келтірудің 100\% сәтті нәтижесі} --- қалпына келтіру мүмкіндігін болжап қана қоймай, іс жүзінде дәлелдедім.}
-
-        \resumeBullet{Барлық жобаларда толық стек мониторингі мен observability енгіздім --- Prometheus, Grafana,
-          Node, Blackbox, cAdvisor және SQL exporters бар Alertmanager, орталықтандырылған ELK логтау және n8n
-          арқылы email мен мессенджерлерге алерттерді автоматты бағыттау --- үнсіз ақауларды нақты әрекет
-          ететін алерттерге айналдырып, инциденттерге әрекет ету уақытын \textbf{40--50\%-ға} қысқарттым.}
-
-        \resumeBullet{Инфрақұрылымды Infrastructure as Code арқылы стандарттадым: виртуалды машиналар, қосымшалар,
-          бэкаптар және мониторинг үшін Ansible рөлдері мен playbook-тары және Terraform provisioning --- қолмен
-          орындалатын операциялық жұмысты \textbf{шамамен 70\%-ға} азайтып, конфигурация дрейфін жойдым және жаңа
-          орталарды қолмен құрудың орнына қайталанатын еттім.}
-
-        \resumeBullet{Қайталанатын операциялық жұмысты \textbf{Go, Bash және Python} құралдарымен автоматтандырдым ---
-          health check, бэкапты тексеру, лог ротациясы, сертификат мерзімін бақылау және серверлер паркіндегі
-          жаппай операциялар --- команданың күнделікті қайталанатын қол жұмысын жойдым.}
-
-        \resumeBullet{Автоматтандыру скрипттерін, IaC жазу, лог пен инциденттерді талдау және құжаттама үшін
-          \textbf{Claude Code және LLM көмегімен инженерлік жұмысты} жеткізу процесінің бір бөлігі ретінде
-          енгіздім, әріптестерге AI көмегімен диагностика workflow-ларын таныстырдым --- команда өнімділігі
-          мен әрекет ету уақытын өлшенетіндей жақсарттым.}
-
-        \resumeBullet{30+ клиенттік жүйе үшін үздіксіз production қолдауын және on-call инциденттерге әрекет етуді
-          қамтамасыз етіп, \textbf{99.9\%+ uptime} деңгейін сақтадым: гипервизор мен желіден бастап Kubernetes
-          арқылы қосымша мен дерекқор деңгейлеріне дейін толық стек бойынша debugging, түпкі себепті талдау, жүйені
-          қалпына келтіру және инциденттен кейінгі жұмыстар.}
-
+        \resumeBullet{On-premise production инфрақұрылымын bare metal деңгейінен бастап құрдым (гипервизорлар, VM, желі,
+          сақтау жүйелері, бэкап, мониторинг) және оны \textbf{30+ клиенттік жүйе} үшін \textbf{15+ гипервизордағы 200+ VM}
+          дейін кеңейттім, \textbf{99.9\%+ uptime}, оның ішінде бүкіл Қазақстан бойынша қолданылатын мемлекеттік қызметтер.}
+        \resumeBullet{On-premise ортада \textbf{15+ HA Kubernetes кластерін} басынан аяғына дейін орнатып, пайдаландым
+          (әрқайсысы 2--3 серверде \textbf{15--25 түйін}): multi-master, сыртқы etcd, keepalived VIP, CNI, ingress, тұрақты
+          сақтау жүйесі. Кластерлерді масштабтап, түйіндерді \textbf{zero downtime} режимінде drain / алып тастадым,
+          оның ішінде сертификаттарды ауыстыру.}
+        \resumeBullet{Көп қабатты Docker кэштеу, тәуелділік кэштері және ортақ runner-лер арқылы GitLab CI/CD build уақытын
+          \textbf{\textasciitilde50\%-ға} қысқарттым.}
+        \resumeBullet{CI/CD-ге міндетті қауіпсіздік кезеңдерін қостым: құпияларды анықтау, образдардың осалдықтарын сканерлеу
+          және конфигурация linting, сондықтан тіркелгі деректері мен осал образдар артефактілерге немесе production
+          registry-ге ешқашан түспейді.}
+        \resumeBullet{Кодтың сапасы мен қауіпсіздігін автоматты сканерлеуді (\textbf{SonarQube}) CI/CD pipeline-дарына
+          біріктіріп, production-ға дейін ақауларды анықтау уақытын қысқарттым.}
+        \resumeBullet{\textbf{Екі мемлекеттік жобаны} Бірыңғай техникалық талаптар бойынша \textbf{үшінші класты (K3)
+          ақпараттық жүйе} ретінде дайындап, Мемлекеттік техникалық қызметтің (МТҚ) аттестациясынан өткіздім. Толық
+          циклге жауап бердім: gap analysis, hardening, дәлелдемелер мен құжаттар, SOC және аудиторлармен жұмыс, барлық
+          ескертулерді жою.}
+        \resumeBullet{Барлық стендтерде Ansible арқылы Linux hardening жасадым: SSH (тек кілт, шектелген шифрлар), PAM
+          (күрделілік, бұғаттау), auditd, sysctl, firewall, ең аз артықшылықпен қолжетімділік. Реттеуші талаптарына сай
+          reverse proxy және тек VPN арқылы әкімшілік қолжетімділігі бар \textbf{DMZ} сегменттеуін жобаладым.}
+        \resumeBullet{Production PostgreSQL-ді жүргіздім: HA және репликация, қауіпсіздік (\texttt{pg\_hba}, рөлдер, TLS),
+          баптау (жады, checkpoint, autovacuum, сұраулар), баяу сұраулар жүктемесін азайттым.}
+        \resumeBullet{Veeam, Vinchin және Proxmox Backup Server, сонымен қатар PostgreSQL WAL архивтеу және point-in-time
+          recovery арқылы бэкап пен DR құрдым; тұрақты қалпына келтіру жаттығулары, \textbf{100\% сәтті нәтиже}.}
+        \resumeBullet{Барлық жобаларда Prometheus, Grafana, Alertmanager, exporters және ELK енгіздім, n8n арқылы алерттерді
+          email мен мессенджерлерге бағыттадым, инциденттерге әрекет ету уақытын \textbf{40--50\%-ға} қысқарттым.}
+        \resumeBullet{Инфрақұрылымды IaC-ке көшірдім (Ansible рөлдері, Terraform), қол жұмысын \textbf{\textasciitilde70\%-ға}
+          азайтып, конфигурация дрейфін жойдым; health check, бэкап тексерулері және сертификат мерзімін бақылауды
+          \textbf{Go, Bash және Python} арқылы автоматтандырдым.}
+        \resumeBullet{Скрипт жазу, IaC, лог пен инциденттерді талдау және құжаттама үшін \textbf{Claude Code және LLM
+          көмегімен инженерлік жұмысты} енгіздім, әріптестерге AI көмегімен диагностиканы үйреттім.}
+        \resumeBullet{30+ жүйе үшін on-call қолдау және инциденттерге әрекет ету: гипервизор мен желіден Kubernetes,
+          қосымшалар мен дерекқорларға дейін толық стек бойынша debugging, түпкі себепті талдау және қалпына келтіру.}
       \resumeItemListEnd
 
     \resumeSubheading
       {Фриланс}{Астана, Қазақстан}
       {Backend әзірлеуші (Go)}{2022 -- шілде 2023}
       \resumeItemListStart
-        \resumeBullet{Go тілінде backend сервистерін әзірледім, веб-қосымша архитектурасын, сұраудың өмірлік циклін
-          және жиі кездесетін ақау түрлерін практикалық тұрғыдан түсіндім --- кейін DevOps инженері ретінде
-          қосымша деңгейіндегі инциденттерді жылдам диагностикалау және backend пен frontend командаларымен
-          тиімді жұмыс істеу үшін қолданамын.}
+        \resumeBullet{Go тілінде backend сервистерін әзірледім; қосымша деңгейіндегі бұл білім қазір инциденттерді
+          диагностикалауды және әзірлеу командаларымен жұмысты жылдамдатады.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
 
-%-----------KEY PROJECTS-----------------
-\section{Негізгі жобалар}
+%-----------PROJECTS-----------------
+\section{Жобалар}
 \resumeSubHeadingListStart
-  \resumeItem{Мемлекеттік ақпараттық қауіпсіздік аттестациясы (K3)}
-    {Екі мемлекеттік жүйенің инфрақұрылымын Қазақстанның үшінші класты ақпараттық жүйелер ретіндегі ақпараттық
-     қауіпсіздік аттестациясына дайындауды басқардым --- hardening, қолжетімділікті басқару, құжаттама және
-     реттеушімен үйлестіру --- екеуі де сәтті өтті.}
-  \resumeItem{On-premise HA Kubernetes платформасы}
-    {Компания жабдығында 15+ multi-master Kubernetes кластерін (әрқайсысы 15--25 түйін) құрып, пайдаландым,
-     оның ішінде HA control plane, жүктемені теңестіру, ingress, тұрақты сақтау жүйесі, GitLab CI/CD арқылы жеткізу
-     және Helm негізіндегі релиздерді басқару.}
-  \resumeItem{Қауіпсіз CI/CD pipeline бағдарламасы}
-    {Docker Swarm және Kubernetes үшін GitLab pipeline-дарын қайта құрдым: build кэштеу (build \textasciitilde50\% жылдамырақ),
-     құпияларды және образдарды сканерлеудің міндетті кезеңдері, Ansible арқылы deploy және орталарды қатаң бөлу.}
-\resumeSubHeadingListEnd
-
-%-----------PERSONAL PROJECTS-----------------
-\section{Жеке жобалар}
-\resumeSubHeadingListStart
-  \resumeItem{Telegram-ға арналған Jobs Mini App (@vacs\_jobs\_bot), 2026}
-    {Жалғыз өзім жобалап, жасап, жүргіземін: Қазақстандағы шулы, спамға толы вакансия топтарын алмастыратын
-     Telegram ішіндегі жұмыс тақтасы. Вакансиялар тек қосымшада орналасады; модератордың орнына форма мен
-     автоматты тексерулер жұмыс істейді; ізденушілер Telegram-нан шықпай-ақ өтініш береді, чатта сөйлеседі,
-     скрининг тесттерінен өтеді және сұхбатқа жазылады (en / ru / kk).
-     Go backend (REST API, bot webhook, фондық тапсырмалар, Telegram initData қолтаңбасын тексеру), Svelte UI,
-     PostgreSQL 16; Caddy артында автоматты Let's Encrypt HTTPS-пен AWS EC2-дегі Docker Compose;
-     дерекқор мен медиа файлдардың күнделікті бэкаптары IAM instance role арқылы S3-ке, сақталған access key-сіз.}
-  \resumeItem{AWS Kubernetes зертханасы (EC2-дегі kubeadm), 2026}
-    {EC2-де толығымен Terraform арқылы Kubernetes v1.36 кластерін (1 control plane + 3 worker) құрдым: public және
-     private subnets бар жеке VPC, private worker-лер үшін NAT ретіндегі control-plane түйіні, шектелген security groups,
-     cloud-init алғашқы жүктеу скрипттері. NetworkPolicy бар Calico CNI, Helm, metrics-server, Gateway API.
-     CKA-ға дайындық үшін қолданылады: etcd бэкабы мен қалпына келтіру, kubeadm жаңарту, RBAC, түйінді drain және қайта қосу.}
-  \resumeItem{AWS Infrastructure as Code және бэкаптар, 2026}
-    {Консоль арқылы жасалған AWS ресурстарын (EC2, Elastic IP, security group, S3) Terraform-ға импорттадым. Versioning,
-     бұғатталған public access және lifecycle expiry бар S3 бэкап bucket; тегтеу және скрипт арқылы stop / start
-     көмегімен шығынды бақылау.}
+  \resumeItem{Telegram-ға арналған Jobs Mini App (@vacs\_jobs\_bot), жеке, 2026}
+    {Жалғыз өзім жасап, жүргіземін: Қазақстандағы спамға толы вакансия топтарын алмастыратын Telegram ішіндегі жұмыс
+     тақтасы; модераторлардың орнына автоматты тексерулер; ізденушілер қосымшада өтініш береді, чатта сөйлеседі, тесттен
+     өтеді және сұхбатқа жазылады (en / ru / kk). Go API + bot webhook, Svelte, PostgreSQL 16, Caddy (Let's Encrypt)
+     артында AWS EC2-дегі Docker Compose, IAM instance role арқылы S3-ке күнделікті бэкаптар (сақталған кілттерсіз).}
+  \resumeItem{AWS Kubernetes зертханасы, жеке, 2026}
+    {EC2-дегі Kubernetes v1.36 (1 control plane + 3 worker), толығымен Terraform-да: жеке VPC, public / private subnets,
+     NAT түйіні, қатаң security groups, cloud-init. Calico NetworkPolicy, Helm, metrics-server, Gateway API. CKA
+     дайындығы: etcd backup / restore, kubeadm жаңарту, RBAC. Консоль арқылы жасалған EC2 / S3 ресурстарын Terraform-ға
+     импорттадым; versioning және lifecycle бар S3 бэкап bucket.}
 \resumeSubHeadingListEnd
 
 %-----------CERTIFICATIONS-----------------
 \section{Сертификаттар}
-\resumeSubHeadingListStart
-  \resumeItem{Cisco Networking Academy}
-    {Network Security (қараша 2023); IT Essentials: PC Hardware and Software (ақпан 2023);
-     Cybersecurity Essentials (қыркүйек 2022); Introduction to Cybersecurity (қыркүйек 2022)}
-\resumeSubHeadingListEnd
+\small{Cisco Networking Academy: Network Security (қараша 2023); IT Essentials (ақпан 2023);
+Cybersecurity Essentials (қыркүйек 2022); Introduction to Cybersecurity (қыркүйек 2022)}
 
 %-----------EDUCATION-----------------
 \section{Білімі}
