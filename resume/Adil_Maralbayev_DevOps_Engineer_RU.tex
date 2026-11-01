@@ -1,0 +1,285 @@
+% Compile with XeLaTeX (Overleaf: Menu -> Compiler -> XeLaTeX)
+%-------------------------
+% Resume in LaTeX
+% Маралбаев Адиль - DevOps / DevSecOps инженер
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{fontspec}
+\setmainfont{CMU Serif}[Extension=.otf,UprightFont=cmunrm,BoldFont=cmunbx,ItalicFont=cmunti,BoldItalicFont=cmunbi]
+\setmonofont{CMU Typewriter Text}[Extension=.otf,UprightFont=cmuntt,BoldFont=cmuntb,ItalicFont=cmunit,BoldItalicFont=cmuntx]
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeBullet}[1]{\item\small{#1 \vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\Large Маралбаев Адиль} & Email: \href{mailto:madil6583@gmail.com}{madil6583@gmail.com} \\
+  \textit{\small DevOps / DevSecOps инженер} & Телефон: +7 702 700 2809 \\
+  \href{https://www.linkedin.com/in/adil-maralbayev-769853280/}{linkedin.com/in/adil-maralbayev} \,|\,
+  \href{https://exi-t.github.io}{exi-t.github.io} & Астана, Казахстан \\
+\end{tabular*}
+
+%-----------SUMMARY-----------------
+\section{О себе}
+\small{DevOps / DevSecOps инженер с опытом практической работы более 2 лет: построение и эксплуатация on-premise
+продуктивной инфраструктуры --- более 200 виртуальных машин на 15+ гипервизорах и 15+ кластеров Kubernetes ---
+для 30+ B2B- и B2G-систем с доступностью 99.9\%+, включая государственные сервисы, которыми пользуются по всему Казахстану.
+Специализация: Kubernetes на bare metal и гипервизорах, Docker Swarm, GitLab CI/CD со встроенными проверками
+безопасности, Infrastructure as Code на Ansible и Terraform. Подготовил и прошёл государственную аттестацию по
+информационной безопасности для государственных информационных систем третьего класса (К3). Сильная база в
+hardening Linux и PostgreSQL, сегментации сети и проектировании DMZ, высокой доступности, аварийном восстановлении
+и мониторинге. Практический опыт с AWS (EC2, VPC, S3, IAM) на личном проекте в продакшене и в Kubernetes-лаборатории,
+построенной на Terraform. Опыт backend-разработки на Go, который ежедневно применяю в автоматизации и для более
+быстрого поиска первопричин инцидентов вместе с продуктовыми командами.}
+\vspace{2pt}
+
+%-----------TECHNICAL SKILLS-----------------
+\section{Технические навыки}
+\resumeSubHeadingListStart
+  \resumeItem{Контейнеры и оркестрация}
+    {Kubernetes (kubeadm, HA control plane, масштабирование кластеров), Helm, kubectl, Docker, Docker Swarm, containerd}
+  \resumeItem{CI/CD и DevSecOps}
+    {GitLab CI/CD, кэширование и оптимизация сборок в пайплайнах, поиск секретов (gitleaks / trufflehog), SAST,
+     сканирование образов контейнеров (Trivy), разделение секретов и окружений в GitLab, реестры артефактов}
+  \resumeItem{IaC и автоматизация}
+    {Ansible, Terraform, Helm-чарты и манифесты, Bash, Go, Python, автоматизация процессов в n8n,
+     автоматизация с Claude Code / LLM}
+  \resumeItem{Облако (AWS)}
+    {EC2, VPC (публичные / приватные подсети, маршрутизация, NAT), Security Groups, Elastic IP, S3 (versioning, lifecycle,
+     public access block), IAM-роли и instance profiles, AWS CLI, Terraform AWS provider и импорт ресурсов;
+     базовые знания Karpenter с HPA для автоматического масштабирования кластера при высокой нагрузке}
+  \resumeItem{Инфраструктура и виртуализация}
+    {On-premise bare metal, Proxmox VE, XCP-ng / Xen Orchestra, VMware Cloud Director, Linux (Ubuntu, RHEL-based);
+     небольшой опыт настройки GPU-сервера (драйверы NVIDIA, CUDA)}
+  \resumeItem{Сети и безопасность}
+    {Сегментация DMZ, VLAN, межсетевые экраны (iptables / nftables / ufw), HAProxy, Nginx, VPN-туннели,
+     hardening SSH и PAM, auditd, базовые настройки ОС в стиле CIS, управление доступом по принципу минимальных привилегий, TLS / PKI}
+  \resumeItem{Базы данных}
+    {PostgreSQL (Patroni HA, репликация, тюнинг, pgBackRest / архивирование WAL, TimescaleDB, hardening ролей и сетевого доступа)}
+  \resumeItem{Мониторинг}
+    {Prometheus, Grafana, Alertmanager, Node / Blackbox / cAdvisor / SQL exporters, Elasticsearch, Logstash, Kibana}
+  \resumeItem{Резервное копирование и DR}
+    {Veeam Agent for Linux, Vinchin, Proxmox Backup Server, логические и физические бэкапы PostgreSQL, учения по восстановлению}
+  \resumeItem{Архитектура}
+    {Небольшой опыт работы с ArchiMate для моделей инфраструктурной и сервисной архитектуры}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{Опыт работы}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Hardcode}{Астана, Казахстан}
+      {DevOps / DevSecOps инженер}{июль 2024 -- ноябрь 2026}
+      \resumeItemListStart
+
+        \resumeBullet{Спроектировал и запустил on-premise продуктивную инфраструктуру с уровня bare metal ---
+          гипервизоры, виртуальные машины, сегментация сети, хранилища, резервное копирование и мониторинг ---
+          расширив парк до \textbf{200+ виртуальных машин на 15+ гипервизорах} и обеспечивая работу \textbf{30+
+          продуктивных систем заказчиков} с \textbf{доступностью 99.9\%+}, включая государственные сервисы, работающие по всему Казахстану.}
+
+        \resumeBullet{Сократил время сборки в GitLab CI/CD \textbf{примерно на 50\%} за счёт
+          послойного кэширования Docker-сборок, кэшей зависимостей и общей стратегии раннеров, ускорив
+          обратную связь по поставке для команд разработки.}
+
+        \resumeBullet{Встроил проверки безопасности прямо в CI/CD как обязательные этапы пайплайна ---
+          автоматический поиск секретов (пароли, API-ключи, приватные ключи, токены), сканирование образов
+          контейнеров на уязвимости и линтинг конфигураций --- что не допускает попадания учётных данных и уязвимых
+          образов в артефакты сборки и продуктивные реестры.}
+
+        \resumeBullet{Подготовил и успешно аттестовал \textbf{два государственных проекта} на соответствие требованиям
+          информационной безопасности Республики Казахстан как \textbf{информационные системы третьего класса (К3)} ---
+          класс, который присваивается государственным информационным системам согласно Единым техническим требованиям и
+          подтверждается аттестационными испытаниями Государственной технической службы (ГТС)
+          до ввода системы в промышленную эксплуатацию. Вёл полный цикл: gap-анализ по требованиям,
+          hardening ОС и приложений, пакет доказательств и документации, взаимодействие с SOC и аудиторами
+          во время оценки и устранение всех выявленных замечаний.}
+
+        \resumeBullet{Развернул, настроил и сопровождал \textbf{15+ отказоустойчивых кластеров Kubernetes на
+          on-premise инфраструктуре полностью и самостоятельно} --- каждый из \textbf{15--25 нод}
+          на 2--3 физических серверах, с multi-master control plane, внешним etcd, балансировкой на
+          keepalived VIP, CNI, ingress, постоянным хранилищем и HA-топологиями приложений --- без управляемого
+          облачного control plane в качестве запасного варианта.}
+
+        \resumeBullet{Неоднократно горизонтально масштабировал продуктивные кластеры Kubernetes: добавлял,
+          безопасно выводил (drain) и удалял worker-ноды \textbf{без простоя} под рост нагрузки и при
+          выводе оборудования из эксплуатации, включая ротацию сертификатов и обслуживание control plane.}
+
+        \resumeBullet{Привёл Linux-парк к стандарту security baseline: hardening SSH (вход только по ключам,
+          ограничение шифров и доступа), политики PAM (сложность паролей, блокировка, лимиты сессий),
+          наборы правил auditd, тюнинг ядра и sysctl, политика межсетевого экрана и минимальные привилегии доступа
+          для виртуальных машин, баз данных и сервисов --- единообразно на всех стендах через Ansible.}
+
+        \resumeBullet{Спроектировал сегментацию сети и \textbf{зонирование DMZ}, отделив публичные точки
+          входа от уровней приложений и баз данных, с контролем входящего и исходящего трафика, reverse proxy и
+          административным доступом только через VPN, в соответствии с требованиями регулятора для государственных систем.}
+
+        \resumeBullet{Администрировал PostgreSQL в продакшене: HA-кластеризация и репликация, настройки
+          безопасности (сетевые ACL, политика \texttt{pg\_hba}, разделение ролей, TLS, зашифрованные учётные данные)
+          и тюнинг производительности (память, checkpoint, autovacuum и оптимизация запросов) --- снизил нагрузку
+          от медленных запросов и стабилизировал высоконагруженные продуктивные базы данных.}
+
+        \resumeBullet{Построил корпоративную систему резервного копирования и аварийного восстановления: Veeam, Vinchin и Proxmox Backup Server
+          для бэкапа, репликации и восстановления ВМ, а также логические и физические бэкапы PostgreSQL с архивированием
+          WAL и восстановлением на момент времени (PITR). Автоматизировал расписание, мониторил состояние бэкапов и регулярно проводил
+          учения по восстановлению со \textbf{100\% успешных восстановлений} --- подтверждая восстанавливаемость, а не
+          предполагая её.}
+
+        \resumeBullet{Внедрил полноценный мониторинг и observability во всех проектах --- Prometheus,
+          Grafana, Alertmanager с Node, Blackbox, cAdvisor и SQL exporters, централизованное логирование в ELK и
+          автоматическая маршрутизация алертов на почту и в мессенджеры через n8n --- превратив скрытые сбои в
+          алерты, по которым можно действовать, и сократив время реагирования на инциденты на \textbf{40--50\%}.}
+
+        \resumeBullet{Стандартизировал инфраструктуру через Infrastructure as Code: роли и плейбуки Ansible и
+          provisioning на Terraform для виртуальных машин, приложений, бэкапов и мониторинга --- сократил ручную
+          операционную работу \textbf{примерно на 70\%}, устранил дрейф конфигураций и сделал новые
+          окружения воспроизводимыми вместо ручной сборки.}
+
+        \resumeBullet{Автоматизировал регулярные операционные задачи инструментами на \textbf{Go, Bash и Python} ---
+          health checks, проверка бэкапов, ротация логов, мониторинг срока действия сертификатов и массовые
+          операции по парку серверов --- избавив команду от повторяющейся ручной рутины.}
+
+        \resumeBullet{Внедрил \textbf{Claude Code и инженерию с помощью LLM} как рабочую часть
+          процесса поставки: написание скриптов автоматизации, IaC, анализ логов и инцидентов,
+          документация; познакомил коллег с диагностическими процессами с помощью AI --- что заметно
+          повысило продуктивность команды и скорость реагирования.}
+
+        \resumeBullet{Обеспечивал постоянную поддержку продакшена и дежурства (on-call) по инцидентам для 30+ систем
+          заказчиков, поддерживая \textbf{доступность 99.9\%+}: отладка, анализ первопричин, восстановление систем
+          и разбор после инцидентов по всему стеку --- от гипервизора и сети через Kubernetes до
+          уровней приложений и баз данных.}
+
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Фриланс}{Астана, Казахстан}
+      {Backend-разработчик (Go)}{2022 -- июль 2023}
+      \resumeItemListStart
+        \resumeBullet{Разрабатывал backend-сервисы на Go, получив рабочее понимание архитектуры веб-приложений,
+          жизненного цикла запроса и типичных причин сбоев --- с тех пор применяю это как DevOps-инженер, чтобы
+          быстро диагностировать инциденты на уровне приложений и эффективно работать с backend- и frontend-командами.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------KEY PROJECTS-----------------
+\section{Ключевые проекты}
+\resumeSubHeadingListStart
+  \resumeItem{Государственная аттестация по информационной безопасности (К3)}
+    {Руководил подготовкой инфраструктуры двух государственных систем к аттестации по информационной
+     безопасности Республики Казахстан как информационных систем третьего класса --- hardening, управление доступом, документация и
+     взаимодействие с регулятором --- обе прошли аттестацию.}
+  \resumeItem{On-premise HA-платформа Kubernetes}
+    {Построил и сопровождал 15+ multi-master кластеров Kubernetes (15--25 нод в каждом) на оборудовании компании,
+     включая HA control plane, балансировку нагрузки, ingress, постоянное хранилище, поставку через GitLab CI/CD и
+     управление релизами на Helm.}
+  \resumeItem{Программа безопасных CI/CD-пайплайнов}
+    {Перестроил пайплайны GitLab для Docker Swarm и Kubernetes с кэшированием сборок (сборки быстрее на \textasciitilde50\%),
+     обязательными этапами поиска секретов и сканирования образов, деплоем через Ansible и строгим разделением окружений.}
+\resumeSubHeadingListEnd
+
+%-----------PERSONAL PROJECTS-----------------
+\section{Личные проекты}
+\resumeSubHeadingListStart
+  \resumeItem{Jobs Mini App для Telegram (@vacs\_jobs\_bot), 2026}
+    {Спроектировал, разработал и поддерживаю в одиночку: доска вакансий внутри Telegram, которая заменяет шумные, заспамленные
+     группы с вакансиями в Казахстане. Вакансии размещаются только в приложении; форма и автоматические проверки заменяют модератора;
+     соискатели откликаются, общаются, проходят тесты и записываются на собеседования, не выходя из Telegram (en / ru / kk).
+     Backend на Go (REST API, webhook бота, фоновые задачи, проверка подписи Telegram initData), UI на Svelte,
+     PostgreSQL 16; Docker Compose на AWS EC2 за Caddy с автоматическим HTTPS от Let's Encrypt;
+     ежедневные бэкапы базы данных и медиафайлов в S3 через IAM instance role, без хранимых ключей доступа.}
+  \resumeItem{Kubernetes-лаборатория на AWS (kubeadm на EC2), 2026}
+    {Построил кластер Kubernetes v1.36 (1 control plane + 3 workers) на EC2 полностью на Terraform: собственный VPC с
+     публичными и приватными подсетями, control-plane нода как NAT для приватных worker-нод, ограниченные security groups,
+     скрипты первой загрузки на cloud-init. Calico CNI с NetworkPolicy, Helm, metrics-server, Gateway API.
+     Используется для подготовки к CKA: бэкап и восстановление etcd, обновления kubeadm, RBAC, drain и повторное подключение нод.}
+  \resumeItem{Infrastructure as Code и бэкапы в AWS, 2026}
+    {Импортировал в Terraform ресурсы AWS, созданные через консоль (EC2, Elastic IP, security group, S3). S3-бакет для бэкапов
+     с versioning, заблокированным публичным доступом и удалением по lifecycle; контроль затрат через теги и скриптовый stop / start.}
+\resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------------
+\section{Сертификаты}
+\resumeSubHeadingListStart
+  \resumeItem{Cisco Networking Academy}
+    {Network Security (ноябрь 2023); IT Essentials: PC Hardware and Software (февраль 2023);
+     Cybersecurity Essentials (сентябрь 2022); Introduction to Cybersecurity (сентябрь 2022)}
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{Образование}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Astana IT University (AITU)}{Астана, Казахстан}
+      {Бакалавр, кибербезопасность; GPA: 3.5 / 4.0}{сентябрь 2021 -- июнь 2024}
+  \resumeSubHeadingListEnd
+
+\end{document}

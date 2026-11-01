@@ -106,9 +106,11 @@ analysis with product teams.}
      Claude Code / LLM-assisted automation}
   \resumeItem{Cloud (AWS)}
     {EC2, VPC (public / private subnets, routing, NAT), Security Groups, Elastic IP, S3 (versioning, lifecycle,
-     public access block), IAM roles and instance profiles, AWS CLI, Terraform AWS provider and resource import}
+     public access block), IAM roles and instance profiles, AWS CLI, Terraform AWS provider and resource import;
+     basic knowledge of Karpenter with HPA for automatic cluster scale-out under high load}
   \resumeItem{Infrastructure \& Virtualisation}
-    {On-premise bare metal, Proxmox VE, XCP-ng / Xen Orchestra, VMware Cloud Director, Linux (Ubuntu, RHEL-based)}
+    {On-premise bare metal, Proxmox VE, XCP-ng / Xen Orchestra, VMware Cloud Director, Linux (Ubuntu, RHEL-based);
+     basic experience setting up a GPU server (NVIDIA drivers, CUDA)}
   \resumeItem{Networking \& Security}
     {DMZ segmentation, VLANs, firewalling (iptables / nftables / ufw), HAProxy, Nginx, VPN tunnels,
      SSH \& PAM hardening, auditd, CIS-style OS baselines, least-privilege access control, TLS / PKI}
@@ -118,6 +120,8 @@ analysis with product teams.}
     {Prometheus, Grafana, Alertmanager, Node / Blackbox / cAdvisor / SQL exporters, Elasticsearch, Logstash, Kibana}
   \resumeItem{Backup \& DR}
     {Veeam Agent for Linux, Vinchin, Proxmox Backup Server, logical \& physical PostgreSQL backups, restore drills}
+  \resumeItem{Architecture}
+    {Basic experience with ArchiMate for infrastructure and service architecture models}
 \resumeSubHeadingListEnd
 
 %-----------EXPERIENCE-----------------
