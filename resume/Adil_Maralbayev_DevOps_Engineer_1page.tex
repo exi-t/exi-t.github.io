@@ -1,0 +1,150 @@
+%-------------------------
+% Resume in LaTeX
+% Maralbayev Adil - Middle DevOps / DevSecOps Engineer
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeBullet}[1]{\item\small{#1 \vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\Large Maralbayev Adil} & Email: \href{mailto:madil6583@gmail.com}{madil6583@gmail.com} \\
+  \textit{\small Middle DevOps / DevSecOps Engineer} & Mobile: +7 702 700 2809 \\
+  \href{https://www.linkedin.com/in/adil-maralbayev-769853280/}{linkedin.com/in/adil-maralbayev} \,|\,
+  \href{https://exi-t.github.io}{exi-t.github.io} & Astana, Kazakhstan \\
+\end{tabular*}
+
+%-----------SUMMARY-----------------
+\section{Summary}
+\small{Middle DevOps / DevSecOps Engineer, 2+ years running on-premise production: 200+ VMs on 15+ hypervisors and
+15+ HA Kubernetes clusters for 30+ B2B and B2G systems at 99.9\%+ uptime, including state services.
+GitLab CI/CD with security gates, Ansible and Terraform IaC, Linux and PostgreSQL hardening, K3 government
+certification. Hands-on AWS (EC2, VPC, S3, IAM). Go background.}
+
+%-----------TECHNICAL SKILLS-----------------
+\section{Technical Skills}
+\resumeSubHeadingListStart
+  \resumeItem{Containers \& CI/CD}
+    {Kubernetes (kubeadm, HA), Helm, Docker, Docker Swarm, GitLab CI/CD, SonarQube, SAST, Trivy, gitleaks}
+  \resumeItem{IaC \& Cloud}
+    {Ansible, Terraform, Bash, Go, Python, n8n; AWS EC2, VPC, S3, IAM; basic Karpenter + HPA}
+  \resumeItem{Infrastructure \& Security}
+    {Proxmox VE, XCP-ng, VMware Cloud Director, Linux, DMZ, HAProxy, Nginx, VPN, SSH / PAM hardening, auditd, TLS / PKI}
+  \resumeItem{Data, Observability \& DR}
+    {PostgreSQL (Patroni, replication, tuning), Prometheus, Grafana, ELK, Veeam, Vinchin, Proxmox Backup Server}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Hardcode}{Astana, Kazakhstan}
+      {Middle DevOps / DevSecOps Engineer}{July 2024 -- November 2026}
+      \resumeItemListStart
+        \resumeBullet{Built on-premise production from bare metal up: \textbf{200+ VMs on 15+ hypervisors},
+          \textbf{30+ customer systems} at \textbf{99.9\%+ uptime}, including state services used Kazakhstan-wide.}
+        \resumeBullet{Deployed and ran \textbf{15+ HA Kubernetes clusters} (15--25 nodes each): multi-master, external etcd,
+          keepalived VIP, ingress, storage; scaled and replaced nodes with \textbf{zero downtime}.}
+        \resumeBullet{Cut GitLab CI/CD build time by \textbf{\textasciitilde50\%}; added mandatory secret, image and
+          \textbf{SonarQube} code-quality scanning, reducing pre-production bug detection time.}
+        \resumeBullet{Certified \textbf{two government systems} as \textbf{K3 information systems} (GTS attestation):
+          gap analysis, Linux hardening, DMZ design, documents, auditor work, all findings fixed.}
+        \resumeBullet{Ran production PostgreSQL (HA, security, tuning); backup and DR with WAL archiving and PITR,
+          \textbf{100\% successful restore drills}.}
+        \resumeBullet{Prometheus, Grafana, ELK and n8n alerting on all projects, cutting incident response time by
+          \textbf{40--50\%}.}
+        \resumeBullet{Ansible and Terraform IaC cut manual work by \textbf{\textasciitilde70\%}; Go, Bash and Python
+          automation; Claude Code in daily engineering.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Freelance}{Astana, Kazakhstan}
+      {Backend Developer (Go)}{2022 -- July 2023}
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeItem{Jobs Mini App for Telegram (@vacs\_jobs\_bot)}
+    {Built and run alone: job board inside Telegram. Go, Svelte, PostgreSQL, Docker on AWS EC2, backups to S3 via IAM role.}
+  \resumeItem{AWS Kubernetes Lab}
+    {kubeadm cluster on EC2, fully in Terraform: own VPC, private subnets, NAT, Calico. CKA practice.}
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{Education, Certificates \& Languages}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Astana IT University (AITU)}{Sep. 2021 -- June 2024}
+    {Bachelor's in Cybersecurity; GPA: 3.5 / 4.0}{}
+  \resumeItem{Cisco Networking Academy}
+    {Network Security, IT Essentials, Cybersecurity Essentials, Introduction to Cybersecurity (2022--2023)}
+  \resumeItem{Languages}
+    {English B2, Russian C2, Kazakh B2}
+\resumeSubHeadingListEnd
+
+\end{document}

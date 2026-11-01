@@ -189,6 +189,10 @@ Go backend background, used daily for automation and root-cause analysis.}
 \small{Cisco Networking Academy: Network Security (Nov 2023); IT Essentials (Feb 2023);
 Cybersecurity Essentials (Sep 2022); Introduction to Cybersecurity (Sep 2022)}
 
+%-----------LANGUAGES-----------------
+\section{Languages}
+\small{English --- B2 (upper-intermediate); Russian --- C2 (proficient); Kazakh --- B2 (upper-intermediate)}
+
 %-----------EDUCATION-----------------
 \section{Education}
   \resumeSubHeadingListStart

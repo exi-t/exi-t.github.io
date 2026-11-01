@@ -197,6 +197,10 @@ Go backend тәжірибесін күнделікті автоматтанды�
 \small{Cisco Networking Academy: Network Security (қараша 2023); IT Essentials (ақпан 2023);
 Cybersecurity Essentials (қыркүйек 2022); Introduction to Cybersecurity (қыркүйек 2022)}
 
+%-----------LANGUAGES-----------------
+\section{Тілдер}
+\small{Ағылшын тілі --- B2 (орташадан жоғары); орыс тілі --- C2 (еркін); қазақ тілі --- B2 (орташадан жоғары)}
+
 %-----------EDUCATION-----------------
 \section{Білімі}
   \resumeSubHeadingListStart
